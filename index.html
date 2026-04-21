@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Don Limón – Sabores Auténticos de la Costa Norteña</title>
+  <meta name="description" content="Restaurante de cocina criolla norteña en Sullana, Piura. Ceviche, lomo saltado y más. ⭐ 4.4 estrellas · 1,538 reseñas en Google.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            body: ['DM Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-[#1A1A1A]">
+
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-2">
+          <span class="text-[#2D7A4F] text-2xl"><i class="fa-solid fa-lemon"></i></span>
+          <span class="font-bold text-xl text-[#1A1A1A]" style="font-family:'Outfit',sans-serif">Don Limón</span>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="hidden lg:flex items-center gap-8">
+          <a href="#destacados" class="text-[#6B6B6B] hover:text-[#2D7A4F] font-medium transition-colors">Platos</a>
+          <a href="#porque-elegirnos" class="text-[#6B6B6B] hover:text-[#2D7A4F] font-medium transition-colors">Nosotros</a>
+          <a href="#galeria" class="text-[#6B6B6B] hover:text-[#2D7A4F] font-medium transition-colors">Galería</a>
+          <a href="#contacto-rapido" class="text-[#6B6B6B] hover:text-[#2D7A4F] font-medium transition-colors">Contacto</a>
+        </nav>
+
+        <!-- CTA desktop -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://wa.me/51999999999" target="_blank"
+             class="bg-[#25D366] text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-[#1ebe5d] transition-colors flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp"></i> Ordenar
+          </a>
+        </div>
+
+        <!-- Mobile toggle -->
+        <button data-landingsite-mobile-menu-toggle
+                class="lg:hidden text-[#1A1A1A] p-2 rounded-lg hover:bg-gray-100 transition-colors">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div data-landingsite-mobile-menu class="hidden lg:hidden bg-white border-t border-gray-100">
+      <nav class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
+        <a href="#destacados" class="py-3 px-4 text-[#6B6B6B] hover:text-[#2D7A4F] hover:bg-[#F0F8F4] rounded-lg font-medium transition-colors">Platos</a>
+        <a href="#porque-elegirnos" class="py-3 px-4 text-[#6B6B6B] hover:text-[#2D7A4F] hover:bg-[#F0F8F4] rounded-lg font-medium transition-colors">Nosotros</a>
+        <a href="#galeria" class="py-3 px-4 text-[#6B6B6B] hover:text-[#2D7A4F] hover:bg-[#F0F8F4] rounded-lg font-medium transition-colors">Galería</a>
+        <a href="#contacto-rapido" class="py-3 px-4 text-[#6B6B6B] hover:text-[#2D7A4F] hover:bg-[#F0F8F4] rounded-lg font-medium transition-colors">Contacto</a>
+        <a href="https://wa.me/51999999999" target="_blank"
+           class="mt-2 bg-[#25D366] text-white py-3 px-4 rounded-lg font-semibold text-center hover:bg-[#1ebe5d] transition-colors flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp"></i> Ordenar por WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="relative min-h-[90vh] lg:min-h-screen flex items-center pt-16 lg:pt-20">
+      <div class="absolute inset-0">
+        <img src="https://assets.ls-assets.com/provider/istock/2207132438.jpg?w=1920"
+             alt="Platos tradicionales peruanos: ceviche, lomo saltado, wantanes fritos"
+             class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent"></div>
+      </div>
+      <div class="relative max-w-7xl mx-auto px-4 lg:px-8 py-20">
+        <div class="max-w-2xl">
+          <span class="inline-block bg-[#2D7A4F] text-white text-sm font-semibold px-4 py-2 rounded-full mb-6">
+            ⭐ 4.4 Estrellas · 1,538 Reseñas en Google
+          </span>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+            Sabores Auténticos de la <span class="text-[#F4D35E]">Costa Norteña</span>
+          </h1>
+          <p class="text-lg md:text-xl text-gray-200 mb-8 leading-relaxed">
+            Descubre los secretos de la cocina criolla norteña en el corazón de Sullana. Platos preparados con ingredientes frescos y las recetas que han conquistado a miles de comensales.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#destacados"
+               class="bg-[#2D7A4F] text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-[#235F3D] transition-all transform hover:scale-105 text-center shadow-lg">
+              <i class="fa-solid fa-utensils mr-2"></i>Ver Nuestra Carta
+            </a>
+            <a href="https://wa.me/51999999999" target="_blank"
+               class="bg-[#25D366] text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-[#1ebe5d] transition-all transform hover:scale-105 text-center shadow-lg">
+              <i class="fa-brands fa-whatsapp mr-2 text-xl"></i>Ordenar por WhatsApp
+            </a>
+          </div>
+          <div class="mt-10 flex items-center gap-6 text-white">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-[#F4D35E] text-xl"></i>
+              <span class="text-sm">Sullana, Piura</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-clock text-[#F4D35E] text-xl"></i>
+              <span class="text-sm">Abierto Hoy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <a href="#destacados" class="text-white text-3xl opacity-70 hover:opacity-100 transition-opacity">
+          <i class="fa-solid fa-chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- PLATOS DESTACADOS -->
+    <section id="destacados" class="bg-[#F0F8F4] py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="text-[#2D7A4F] font-semibold text-sm uppercase tracking-wider">Nuestra Especialidad</span>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mt-3 mb-4">Platos que Enamoran</h2>
+          <p class="text-[#6B6B6B] text-lg max-w-2xl mx-auto">
+            Preparaciones tradicionales que combinan el sabor auténtico del norte peruano con ingredientes frescos y de calidad.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+
+          <!-- Card: Ceviche Clásico -->
+          <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://assets.ls-assets.com/provider/istock/2207132399.jpg?w=768"
+                   alt="Ceviche tradicional peruano"
+                   class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+              <div class="absolute top-4 right-4 bg-[#D94F3D] text-white text-xs font-bold px-3 py-1 rounded-full">Popular</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-[#1A1A1A] mb-2">Ceviche Clásico</h3>
+              <p class="text-[#6B6B6B] text-sm mb-4">Pescado fresco marinado en limón, cebolla morada y ají, el sabor típico del norte.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-[#2D7A4F] font-bold text-lg">S/. 28</span>
+                <a href="#contacto-rapido" class="text-[#2D7A4F] font-medium text-sm hover:underline">Ver más →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card: Lomo Saltado -->
+          <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://assets.ls-assets.com/provider/istock/2242093979.jpg?w=768"
+                   alt="Lomo Saltado tradicional"
+                   class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+              <div class="absolute top-4 right-4 bg-[#F4D35E] text-[#1A1A1A] text-xs font-bold px-3 py-1 rounded-full">Chef's Choice</div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-[#1A1A1A] mb-2">Lomo Saltado</h3>
+              <p class="text-[#6B6B6B] text-sm mb-4">Tiras de res salteadas con cebolla, tomate y ají, acompañado de arroz y papas fritas.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-[#2D7A4F] font-bold text-lg">S/. 32</span>
+                <a href="#contacto-rapido" class="text-[#2D7A4F] font-medium text-sm hover:underline">Ver más →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card: Ceviche Chalaco -->
+          <div class="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://assets.ls-assets.com/provider/istock/2239218464.jpg?w=768"
+                   alt="Ceviche Chalaco"
+                   class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+            </div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-[#1A1A1A] mb-2">Ceviche Chalaco</h3>
+              <p class="text-[#6B6B6B] text-sm mb-4">Versión norteña con cancha molida, choclo y camote amarillo. Un sabor único.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-[#2D7A4F] font-bold text-lg">S/. 30</span>
+                <a href="#contacto-rapido" class="text-[#2D7A4F] font-medium text-sm hover:underline">Ver más →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="text-center mt-12">
+          <a href="#contacto-rapido"
+             class="inline-flex items-center gap-2 bg-[#2D7A4F] text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-[#235F3D] transition-colors">
+            <i class="fa-solid fa-book-open"></i>Ver Carta Completa
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ¿POR QUÉ NOSOTROS? -->
+    <section id="porque-elegirnos" class="bg-[#1F4A33] py-16 lg:py-24 relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-96 h-96 bg-[#2D7A4F] opacity-20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+      <div class="absolute bottom-0 left-0 w-72 h-72 bg-[#F4D35E] opacity-10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+      <div class="max-w-7xl mx-auto px-4 lg:px-8 relative">
+        <div class="text-center mb-12">
+          <span class="text-[#F4D35E] font-semibold text-sm uppercase tracking-wider">¿Por qué nosotros?</span>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mt-3 mb-4">La Experiencia Don Limón</h2>
+          <p class="text-gray-300 text-lg max-w-2xl mx-auto">Más de una década compartiendo los mejores sabores de la costa norteña con familias y visitantes.</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-[#2D7A4F] rounded-full flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-leaf text-3xl text-white"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Ingredientes Frescos</h3>
+            <p class="text-gray-400">Seleccionamos los mejores productos locales cada día para garantizar calidad.</p>
+          </div>
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-[#2D7A4F] rounded-full flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-fire-flame-curved text-3xl text-white"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Recetas Tradicionales</h3>
+            <p class="text-gray-400">Preparaciones auténticas que preservan el sabor de la cocina norteña.</p>
+          </div>
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-[#2D7A4F] rounded-full flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-heart text-3xl text-white"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Hecho con Amor</h3>
+            <p class="text-gray-400">Cada plato es preparado con dedicación y cariño por nuestro equipo.</p>
+          </div>
+          <div class="text-center group">
+            <div class="w-20 h-20 bg-[#2D7A4F] rounded-full flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-users text-3xl text-white"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">1,538+ Clientes Felices</h3>
+            <p class="text-gray-400">La satisfacción de nuestros comensales es nuestro mayor logro.</p>
+          </div>
+        </div>
+        <div class="mt-16 bg-[#2D7A4F] rounded-2xl p-8 lg:p-12 flex flex-col lg:flex-row items-center justify-between gap-8">
+          <div class="text-center lg:text-left">
+            <h3 class="text-2xl lg:text-3xl font-bold text-white mb-2">¿Tienes hambre?</h3>
+            <p class="text-gray-200 text-lg">Ordena ahora y disfruta de nuestros platos en la comodidad de tu hogar.</p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="https://wa.me/51999999999" target="_blank"
+               class="bg-[#F4D35E] text-[#1A1A1A] px-8 py-4 rounded-lg font-bold text-lg hover:bg-[#e6c354] transition-colors text-center whitespace-nowrap">
+              <i class="fa-solid fa-bag-shopping mr-2"></i>Hacer un Pedido
+            </a>
+            <a href="#contacto-rapido"
+               class="bg-white/10 text-white border-2 border-white/30 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/20 transition-colors text-center whitespace-nowrap">
+              <i class="fa-solid fa-map-location-dot mr-2"></i>Visítanos
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="bg-white py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="text-[#2D7A4F] font-semibold text-sm uppercase tracking-wider">Galería</span>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mt-3 mb-4">Nuestras Delicias</h2>
+          <p class="text-[#6B6B6B] text-lg max-w-2xl mx-auto">Una muestra de lo que te espera cuando nos visitas.</p>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="col-span-2 row-span-2 relative group overflow-hidden rounded-2xl">
+            <img src="https://assets.ls-assets.com/provider/istock/2154317850.jpg?w=1200"
+                 alt="Variedad de platos peruanos"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+              <span class="text-white font-semibold text-lg">Platos Típicos</span>
+            </div>
+          </div>
+          <div class="relative group overflow-hidden rounded-2xl h-48">
+            <img src="https://assets.ls-assets.com/provider/istock/2193577381.jpg?w=768"
+                 alt="Escabeche peruano"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+          </div>
+          <div class="relative group overflow-hidden rounded-2xl h-48">
+            <img src="https://assets.ls-assets.com/provider/istock/2239218438.jpg?w=768"
+                 alt="Parihuela y majaguas"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+          </div>
+          <div class="relative group overflow-hidden rounded-2xl h-48">
+            <img src="https://assets.ls-assets.com/provider/istock/2179740464.jpg?w=768"
+                 alt="Anticuchos"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+          </div>
+          <div class="relative group overflow-hidden rounded-2xl h-48">
+            <img src="https://assets.ls-assets.com/provider/istock/2227152920.jpg?w=768"
+                 alt="Choros a la chalaca"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+          </div>
+          <div class="col-span-2 relative group overflow-hidden rounded-2xl">
+            <img src="https://assets.ls-assets.com/provider/istock/2270641087.jpg?w=1200"
+                 alt="Chaufa con chicharrones"
+                 class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+              <span class="text-white font-semibold text-lg">Chifa Norteño</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO RÁPIDO -->
+    <section id="contacto-rapido" class="relative py-16 lg:py-24">
+      <div class="absolute inset-0">
+        <img src="https://assets.ls-assets.com/provider/istock/2239218464.jpg?w=1920"
+             alt="Fondo de comida"
+             class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-[#1F4A33]/90"></div>
+      </div>
+      <div class="relative max-w-4xl mx-auto px-4 lg:px-8 text-center">
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full mb-6">
+          <i class="fa-brands fa-whatsapp text-[#25D366] text-xl"></i>
+          <span class="text-white font-medium">Pedidos por WhatsApp</span>
+        </div>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">¿Listo para probar lo mejor del norte?</h2>
+        <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">Contáctanos directamente por WhatsApp para hacer tu pedido o reservación. ¡Te esperamos!</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4 mb-12">
+          <a href="https://wa.me/51999999999" target="_blank"
+             class="bg-[#25D366] text-white px-10 py-5 rounded-xl font-bold text-xl hover:bg-[#1ebe5d] transition-all transform hover:scale-105 shadow-lg inline-flex items-center justify-center gap-3">
+            <i class="fa-brands fa-whatsapp text-3xl"></i>
+            <span>Enviar Mensaje</span>
+          </a>
+        </div>
+        <div class="grid sm:grid-cols-3 gap-6 text-center">
+          <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
+            <i class="fa-solid fa-phone text-[#F4D35E] text-2xl mb-3"></i>
+            <p class="text-white font-semibold">Llámanos</p>
+            <p class="text-gray-300 text-sm mt-1">(073) 481-1234</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
+            <i class="fa-solid fa-location-dot text-[#F4D35E] text-2xl mb-3"></i>
+            <p class="text-white font-semibold">Dirección</p>
+            <p class="text-gray-300 text-sm mt-1">Av. Panama 456, Sullana</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
+            <i class="fa-solid fa-clock text-[#F4D35E] text-2xl mb-3"></i>
+            <p class="text-white font-semibold">Horario</p>
+            <p class="text-gray-300 text-sm mt-1">Lun-Dom: 11am - 10pm</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1A1A1A] text-gray-400 py-8">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="text-[#2D7A4F] text-xl"><i class="fa-solid fa-lemon"></i></span>
+        <span class="text-white font-bold" style="font-family:'Outfit',sans-serif">Don Limón</span>
+      </div>
+      <p class="text-sm text-center">© 2024 Don Limón · Sullana, Piura · Todos los derechos reservados</p>
+      <div class="flex items-center gap-4">
+        <a href="https://wa.me/51999999999" target="_blank" class="hover:text-[#25D366] transition-colors text-xl">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="#" class="hover:text-[#E1306C] transition-colors text-xl">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="hover:text-[#1877F2] transition-colors text-xl">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="index.js"></script>
+</body>
+</html>
